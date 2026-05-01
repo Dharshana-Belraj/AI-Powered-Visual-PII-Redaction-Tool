@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+venv_new/
+env/
+.env
+.git
+.gitignore
+node_modules/
+*.db
+*.sqlite3
+*.log
