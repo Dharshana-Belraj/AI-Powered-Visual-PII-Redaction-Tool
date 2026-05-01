@@ -1,6 +1,6 @@
-# PII Identification System
+# AI-Powered-Visual-PII-Redaction-Tool
 
-The PII (Personally Identifiable Information) Identification System is an end-to-end application designed to detect sensitive information using **Donut model & YOLOv8**. It provides a scalable **FastAPI backend** for model inference and API management, along with a modern **React + Tailwind CSS frontend** for user interaction.
+The AI-Powered-Visual-PII-Redaction-Tool is an end-to-end application designed to detect sensitive information using **Donut model & YOLOv8**. It provides a scalable **FastAPI backend** for model inference and API management, along with a modern **React + Tailwind CSS frontend** for user interaction.
 
 ---
 
